@@ -1,4 +1,4 @@
-const cartTotal = 5000;
+const cartTotal = 3000;
 const shippingCost = 50;
 const coupon = "ABC";
 const isMember = false;
